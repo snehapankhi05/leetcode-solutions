@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/snehapankhi05/leetcode-solutions/tree/master/0067-add-binary) |
+| [0190-reverse-bits](https://github.com/snehapankhi05/leetcode-solutions/tree/master/0190-reverse-bits) |
 ## Simulation
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/snehapankhi05/leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/snehapankhi05/leetcode-solutions/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/snehapankhi05/leetcode-solutions/tree/master/0190-reverse-bits) |
 ## Tree
 |  |
 | ------- |
